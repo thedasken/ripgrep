@@ -1,0 +1,4 @@
+Hello world
+This is Go
+Golang is cool
+Go is fast
